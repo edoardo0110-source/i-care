@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Gestione blog ed eventi — Admin I CARE</title>
+<style>
+ :root{--blu:#0077B6;--blu-sc:#005F92;--g:#3a4a54}
+ *{box-sizing:border-box} body{font:16px/1.5 'Nunito Sans',system-ui,sans-serif;color:var(--g);background:#f6f9fb;margin:0}
+ header.top{background:#fff;border-bottom:1px solid #dde6ec;padding:.8rem 1.25rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+ header.top strong{color:var(--blu)} .sp{flex:1}
+ main{max-width:860px;margin:2rem auto;padding:0 1.25rem}
+ h1{font-size:1.5rem;margin:0 0 1rem;color:#14303f} h2{font-size:1.1rem;margin:1.75rem 0 .5rem;color:#14303f}
+ .box{background:#fff;border:1px solid #dde6ec;border-radius:10px;padding:1.25rem;margin-bottom:1rem}
+ label{display:block;font-weight:600;font-size:14px;margin:1rem 0 .3rem}
+ input[type=text],input[type=date],textarea,select,input[type=file]{width:100%;padding:.6rem .7rem;border:1px solid #c5d3dc;border-radius:6px;font:inherit;background:#fff}
+ textarea{min-height:110px;resize:vertical} textarea.big{min-height:320px}
+ input:focus,textarea:focus{outline:3px solid rgba(0,119,182,.3);border-color:var(--blu)}
+ .hint{font-size:13px;color:#5b6d78;margin-top:.25rem}
+ button,.btn{display:inline-block;background:var(--blu);color:#fff;border:0;border-radius:6px;padding:.6rem 1.1rem;font:600 14px inherit;cursor:pointer;text-decoration:none}
+ button:hover{background:var(--blu-sc)} button.sec{background:#fff;color:var(--blu);border:1px solid var(--blu)} button.del{background:#fff;color:#9B1F24;border:1px solid #9B1F24}
+ button:disabled{opacity:.5;cursor:default}
+ .row{display:flex;gap:.75rem;align-items:center;justify-content:space-between;padding:.75rem 0;border-top:1px solid #edf2f5} .row:first-child{border-top:0}
+ .row .t{font-weight:600;color:#14303f} .row .m{font-size:13px;color:#5b6d78} .act{display:flex;gap:.5rem;flex-shrink:0}
+ .badge{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:2px 8px;border-radius:99px;margin-left:.4rem}
+ .on{background:rgba(29,111,58,.12);color:#1D6F3A}.off{background:rgba(155,31,36,.12);color:#9B1F24}
+ .msg{padding:.7rem 1rem;border-radius:6px;margin-bottom:1rem}.ok{background:#e6f4ea;color:#1D6F3A}.err{background:#fdecea;color:#9B1F24}.warn{background:#fff6dd;color:#7a5b00}
+ .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem} @media(max-width:640px){.grid2{grid-template-columns:1fr}}
+ .dt{border:1px solid #dde6ec;border-radius:8px;padding:1rem;margin-top:1rem;background:#fbfdfe}
+ .chk{display:flex;gap:.5rem;align-items:center;font-weight:600;margin-top:1.25rem}.chk input{width:auto}
+ .tabs{display:flex;gap:.5rem;margin-bottom:1rem}
+</style>
+</head>
+<body>
+<header class="top">
+  <strong>I CARE · Gestione blog ed eventi</strong>
+  <span class="sp"></span>
+  <span id="stato-cartella" class="hint"></span>
+  <button class="sec" id="btn-collega" hidden>Collega la cartella del sito</button>
+  <form method="post" action="../api/logout" style="margin:0"><button class="sec" type="submit">Esci</button></form>
+</header>
+<main id="app"><p>Caricamento…</p></main>
+<script src="../blog-eventi/js/blog-eventi.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

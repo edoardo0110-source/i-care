@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Newsletter — Associazione I CARE</title>
+  <meta name="description" content="Iscriviti alla newsletter dell'Associazione I CARE per restare aggiornato su eventi, incontri e novità.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Salta al contenuto</a>
+
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="images/logo.png" alt="Associazione I Care" class="logo-image">
+      <div class="logo-text">
+        <div class="logo-assoc">Associazione</div>
+        <div class="logo-icare">I CARE</div>
+        <div class="logo-sub">Cura · Assistenza · Rispetto · Empatia</div>
+      </div>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html#chi-siamo">Chi Siamo</a></li>
+      <li><a href="index.html#cosa-facciamo">Cosa Facciamo</a></li>
+      <li><a href="index.html#cure">Cure del Dolore</a></li>
+      <li><a href="index.html#terapie">Terapie</a></li>
+      <li><a href="index.html#come-sostenerci">Come Sostenerci</a></li>
+      <li><a href="cinque-per-mille.html">5 × 1000</a></li>
+      <li><a href="index.html#volontari">Volontari</a></li>
+      <li><a href="blog-eventi/blog.html">Blog &amp; Eventi</a></li>
+      <li><a href="index.html#contatti" class="cta">Contatti</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Apri il menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-wrap">
+
+  <header class="page-header">
+    <div class="page-header-inner">
+      <a href="index.html" class="page-back">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+        Torna al sito
+      </a>
+      <div class="page-tag">Resta aggiornato</div>
+      <h1 class="page-h1">Iscriviti alla Newsletter</h1>
+      <p class="page-lead">Aggiornamenti su eventi, incontri e novità dell'Associazione I CARE direttamente nella tua casella di posta.</p>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-body">
+
+    <div class="page-section fade-up">
+      <div class="section-label">Iscrizione</div>
+      <h2>Tieniti informato</h2>
+      <p>La newsletter viene inviata circa una volta al mese. Potrai cancellarti in qualsiasi momento con un semplice click.</p>
+
+      <div class="nl-form-wrap" style="margin-top:1.5rem;">
+        <form action="invio-newsletter.php" method="POST" id="nl-form">
+          <label for="nl-nome">Nome e cognome</label>
+          <input type="text" id="nl-nome" name="nome" placeholder="Mario Rossi" required autocomplete="name">
+
+          <label for="nl-email">Indirizzo e-mail</label>
+          <input type="email" id="nl-email" name="email" placeholder="mario.rossi@email.com" required autocomplete="email">
+
+          <button type="submit" class="nl-submit">
+            <svg style="width:16px;height:16px;stroke:white;fill:none;stroke-width:2;" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Iscriviti
+          </button>
+        </form>
+        <p class="nl-privacy-note">Iscrivendoti accetti la nostra <a href="privacy.html" style="color:var(--blu);">Informativa sulla Privacy</a>. I tuoi dati non saranno mai condivisi con terzi e verranno utilizzati esclusivamente per l'invio della newsletter.</p>
+    </div>
+    </div>
+
+    <div class="page-divider"></div>
+
+    <div class="page-section fade-up">
+      <div class="section-label">Cosa riceverai</div>
+      <h2>Cosa trovi nella newsletter</h2>
+      <ul class="page-list" style="margin-top:1rem;">
+        <li>Inviti agli incontri e agli eventi organizzati dall'associazione</li>
+        <li>Aggiornamenti sulle attività di supporto ai pazienti</li>
+        <li>Storie e testimonianze di pazienti e volontari</li>
+        <li>Novità sul fronte delle terapie per il dolore cronico</li>
+        <li>Opportunità per diventare volontario o sostenitore</li>
+      </ul>
+    </div>
+
+  </main>
+
+  <footer class="page-footer">
+    <div class="page-footer-inner">
+      <a href="index.html" class="pf-logo">I CARE</a>
+      <ul class="pf-links">
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="cookie.html">Cookie</a></li>
+        <li><a href="codice-etico.html">Codice Etico</a></li>
+        <li><a href="amministrazione.html">Amministrazione</a></li>
+      </ul>
+      <span class="pf-copy">© 2025 Associazione I CARE · CF 94067580152</span>
+    </div>
+  </footer>
+
+</div>
+<script src="js/pages.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5.0.3/dist/email.min.js"></script>
+<script src="js/email-config.js"></script>
+<script src="js/invia-email.js"></script>
+</body>
+</html>
+

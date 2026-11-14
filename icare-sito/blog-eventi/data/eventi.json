@@ -1,0 +1,43 @@
+[
+  {
+    "id": "e0000001",
+    "slug": "gare-di-burraco",
+    "titolo": "Gare di Burraco",
+    "categoria": "Evento",
+    "riassunto": "Tre serate di burraco in Carate Brianza, Concorezzo e Busnago per sostenere I CARE.",
+    "immagine": "images/carte.jpg",
+    "introduzione": "Le gare di burraco organizzate da I CARE si svolgono in tre date, in tre location diverse, con lo stesso obiettivo: raccogliere fondi per sostenere i pazienti con dolore cronico e migliorare le cure dell'ASST Brianza.",
+    "dopo": "## Partecipazione\n\nNon è necessario essere esperti: l'importante è la voglia di divertirsi e fare del bene. Tutte le quote raccolte saranno destinate ai progetti di terapia del dolore e al sostegno della comunità di pazienti e volontari.\n\n## Info e prenotazioni\n\nPer prenotare il tuo posto o chiedere maggiori informazioni, scrivi a [info@associazioneicare.com](mailto:info@associazioneicare.com) oppure chiama i numeri indicati per ogni serata.",
+    "date": [
+      {
+        "data": "2026-02-21",
+        "luogo": "Busnago",
+        "sede": "Centro civico comunale Busnago, Via Piave 6",
+        "orario": "ritrovo ore 18:30, torneo ore 19:00",
+        "quota": "",
+        "dettaglio": "Un torneo di burraco con apericena inclusa, per divertirsi insieme e sostenere le attività di I CARE."
+      },
+      {
+        "data": "2026-01-17",
+        "luogo": "Concorezzo",
+        "sede": "Centro pensionati Concorezzo, Viale Libertà 12",
+        "orario": "ritrovo ore 18:30, torneo ore 19:00",
+        "quota": "",
+        "dettaglio": "Una serata speciale di gioco e convivialità per sostenere i progetti di assistenza ai pazienti con dolore cronico."
+      },
+      {
+        "data": "2025-06-07",
+        "luogo": "Carate Brianza",
+        "sede": "Centro Pierino Aliverti, Via Nazario Sauro 26",
+        "orario": "ritrovo ore 14:30, torneo ore 15:00",
+        "quota": "15€",
+        "dettaglio": "Una giornata di carte, sorrisi e solidarietà: l'apericena finale è inclusa nella quota e il ricavato sostiene l'acquisto di un ecografo per l'ambulatorio di terapia del dolore."
+      }
+    ],
+    "pubblicato": true,
+    "lead": "Una serie di serate dedicate al burraco e alla solidarietà, per sostenere le attività di I CARE.",
+    "descrizione": "Scopri tutte le gare di burraco organizzate da I CARE: date, luoghi e orari di ogni serata di solidarietà.",
+    "riassunto_eventi": "Un unico evento con tre serate di burraco a Carate Brianza, Concorezzo e Busnago per sostenere I CARE.",
+    "aside": "**Hai bisogno di aiuto?**\n\nContattaci per sapere quale serata è più comoda per te, oppure visita la pagina [Eventi](eventi.html) per altre iniziative solidali."
+  }
+]
